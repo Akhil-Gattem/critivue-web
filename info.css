@@ -1100,11 +1100,21 @@ html[data-theme="light"] .cv-theme-btn .ic-sun { display: none; }
     gap: 12px;
   }
   .cv-btn-label-mobile { display: none; }
-  .cv-btn-label-desktop { display: flex; flex-direction: column; text-align: left; line-height: 1.1; }
+  .cv-btn-label-desktop { display: flex; flex-direction: column; text-align: left; line-height: 1.15; }
   .cv-btn-label-desktop small { font-size: 11px; font-weight: 500; opacity: 0.82; }
   .cv-btn-label-desktop strong { font-size: 14px; font-weight: 700; }
-  .cv-btn-play { height: auto; padding: 11px 20px; border-radius: 13px; }
-  .cv-btn-web { height: auto; padding: 14px 20px; border-radius: 13px; font-size: 14px; }
+  .cv-btn-play,
+  .cv-btn-web {
+    height: 56px;
+    min-width: 184px;
+    padding: 0 20px;
+    border-radius: 13px;
+    gap: 10px;
+    justify-content: center;
+  }
+  .cv-btn-play .cv-play-icon,
+  .cv-btn-web .cv-globe-icon { width: 18px; height: 18px; }
+  .cv-btn-web .cv-arrow-icon { display: none; }
   .cv-hero-facts {
     align-items: center;
     gap: 20px;
@@ -1270,7 +1280,7 @@ html[data-theme="light"] .cv-theme-btn .ic-sun { display: none; }
   .cv-banner h2 { font-size: 40px; }
   .cv-banner p { font-size: 14.5px; }
   .cv-banner-ctas { flex-direction: row; flex-wrap: wrap; }
-  .cv-btn-banner-play, .cv-btn-banner-web { width: auto; }
+  .cv-btn-banner-play, .cv-btn-banner-web { width: auto; height: 48px; min-width: 224px; }
   .cv-banner-meta { font-size: 12px; color: #9e958a; }
   .cv-banner-meta code { padding: 2px 6px; border-radius: 5px; background: rgba(255, 255, 255, 0.08); color: #e6ddd1; }
 
