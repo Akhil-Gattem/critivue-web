@@ -20,8 +20,8 @@ html[data-theme="dark"] {
   --cv-amber: #f2b441;
   --cv-amber-bg: rgba(242, 180, 65, 0.15);
   --cv-amber-border: rgba(242, 180, 65, 0.32);
-  --cv-btn-primary-bg: #ff5900;
-  --cv-btn-primary-ink: #fffaf5;
+  --cv-btn-primary-bg: #ff985f;
+  --cv-btn-primary-ink: #2b1005;
   --cv-btn-sec-bg: #201e1b;
   --cv-btn-sec-ink: #faf8f4;
   --cv-nav-bg: rgba(15, 14, 13, 0.86);
@@ -257,8 +257,8 @@ html[data-theme="light"] .cv-theme-btn .ic-sun { display: none; }
   padding: 0 12px;
   background: var(--cv-btn-primary-bg);
   color: var(--cv-btn-primary-ink);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.24);
+  border: 1px solid rgba(255, 198, 163, 0.28);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
 }
 .cv-btn-web {
   height: 48px;
@@ -1008,8 +1008,8 @@ html[data-theme="light"] .cv-theme-btn .ic-sun { display: none; }
 .cv-btn-banner-play {
   width: 100%;
   padding: 13px 18px;
-  background: #ff5900;
-  color: #fffaf5;
+  background: #ff985f;
+  color: #2b1005;
   border: 0;
 }
 .cv-btn-banner-web {
