@@ -94,6 +94,18 @@
     return `${clean} / ${outOf}`;
   }
 
+  function escapeHtml(value) {
+    return String(value ?? '').replace(/[&<>"']/g, ch => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[ch]);
+  }
+
+  function genreLabel(entry) {
+    if (typeof entry === 'string') return entry.trim();
+    if (entry && typeof entry.name === 'string') return entry.name.trim();
+    return '';
+  }
+
   function movieSlugPath(id, title) {
     const slug = String(title || '')
       .toLowerCase()
@@ -180,8 +192,8 @@
       chipsWrap.innerHTML = s.chips.map(c => `
         <span class="cv-chip">
           <span class="cv-dot ${c.kind === 'Audience' ? 'cv-dot-amber' : 'cv-dot-orange'}"></span>
-          <span>${c.name}</span>
-          <strong>${c.score}</strong>
+          <span>${escapeHtml(c.name)}</span>
+          <strong>${escapeHtml(c.score)}</strong>
         </span>
       `).join('');
     }
@@ -331,10 +343,15 @@
         const ratedCritics = (m.criticsReviews || []).filter(r => typeof r.rating === 'number' && Number(r.outOf) > 0);
         const firstCritic = ratedCritics.find(r => /times/i.test(r.name || '')) || ratedCritics[0];
 
+        const genreNames = (Array.isArray(m.genres) ? m.genres : [])
+          .map(genreLabel)
+          .filter(Boolean)
+          .slice(0, 2);
+
         samples[idx] = {
           ...sample,
           title: m.title || sample.title,
-          meta: [...(Array.isArray(m.genres) ? m.genres.slice(0, 2) : []), m.releaseYear || 2026].join(' · '),
+          meta: [...genreNames, m.releaseYear || 2026].join(' · '),
           score,
           verdictLabel,
           verdictTone,
