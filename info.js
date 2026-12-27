@@ -201,14 +201,19 @@
     document.querySelectorAll('.js-live-score').forEach(el => { el.textContent = `${s.score}/5`; });
     document.querySelectorAll('.js-bare-score').forEach(el => { el.textContent = s.score; });
     document.querySelectorAll('.js-live-score-big').forEach(el => { el.innerHTML = `${s.score}<small>/5</small>`; });
-    document.querySelectorAll('.js-ticket-dispatch').forEach(el => { el.textContent = s.dispatch; });
+    document.querySelectorAll('.js-ticket-dispatch').forEach(el => {
+      const year = String(s.meta || '').match(/\b(19|20)\d{2}\b/);
+      el.textContent = year ? year[0] : s.dispatch;
+    });
     document.querySelectorAll('.js-ticket-title').forEach(el => { el.textContent = s.title; });
+    document.querySelectorAll('.js-ticket-breakdown').forEach(el => {
+      el.textContent = `Critics ${s.critics.replace(/\s+/g, '')} · BMS ${s.bmsShort}`;
+    });
     document.querySelectorAll('.js-ticket-slug').forEach(el => { el.textContent = `critivue.pages.dev/movie/${s.id}`; });
+    document.querySelectorAll('.js-ticket-band').forEach(el => el.classList.toggle('is-amber', isAmber));
     document.querySelectorAll('.js-ticket-score').forEach(el => {
       el.innerHTML = `${s.score}<small>/5</small>`;
-      el.classList.toggle('is-amber', isAmber);
     });
-    document.querySelectorAll('.js-ticket-link').forEach(el => { el.href = s.path; });
     document.querySelectorAll('.js-ticket-img').forEach(img => {
       img.style.display = 'block';
       img.src = s.posterUrl;

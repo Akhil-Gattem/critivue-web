@@ -97,6 +97,37 @@
       <symbol id="ic-moon" viewBox="0 0 24 24">
         <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
       </symbol>
+      <symbol id="ic-qr" viewBox="0 0 21 21">
+        <rect width="21" height="21" rx="2" fill="#faf8f4"/>
+        <!-- Top-left finder -->
+        <rect x="2" y="2" width="6" height="6" rx="1" fill="#171513"/>
+        <rect x="3" y="3" width="4" height="4" rx="0.5" fill="#faf8f4"/>
+        <rect x="4" y="4" width="2" height="2" rx="0.3" fill="#171513"/>
+        <!-- Top-right finder -->
+        <rect x="13" y="2" width="6" height="6" rx="1" fill="#171513"/>
+        <rect x="14" y="3" width="4" height="4" rx="0.5" fill="#faf8f4"/>
+        <rect x="15" y="4" width="2" height="2" rx="0.3" fill="#171513"/>
+        <!-- Bottom-left finder -->
+        <rect x="2" y="13" width="6" height="6" rx="1" fill="#171513"/>
+        <rect x="3" y="14" width="4" height="4" rx="0.5" fill="#faf8f4"/>
+        <rect x="4" y="15" width="2" height="2" rx="0.3" fill="#171513"/>
+        <!-- Data modules -->
+        <rect x="9.5" y="2.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="9.5" y="5.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="2.5" y="9.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="5.5" y="9.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="8.5" y="9.5" width="2" height="2" rx="0.3" fill="#171513"/>
+        <rect x="12" y="9.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="15" y="9.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="17.5" y="9.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="9.5" y="13" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="12.5" y="12.5" width="2" height="2" rx="0.3" fill="#171513"/>
+        <rect x="16" y="12.5" width="2.5" height="1.5" fill="#171513"/>
+        <rect x="11" y="15.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="14" y="15.5" width="2" height="2" rx="0.3" fill="#171513"/>
+        <rect x="9.5" y="17.5" width="1.5" height="1.5" fill="#171513"/>
+        <rect x="17" y="16" width="1.5" height="3" fill="#171513"/>
+      </symbol>
     </defs>
   </svg>
 
@@ -320,28 +351,34 @@
             </div>
           </article>
 
-          <article class="cv-story-card cv-story-ticket-wrap">
+          <article class="cv-story-card cv-story-share-wrap">
             <div class="cv-story-top">
               <span class="cv-badge-copper">03 · Shareable</span>
               <span class="cv-muted-meta">WhatsApp · Stories</span>
             </div>
-            <a class="cv-ticket js-ticket-link" href="/movie/24/aakasamlo-oka-tara-reviews">
-              <div class="cv-ticket-head"><span>CRITIVUE</span><span class="js-ticket-dispatch">DISPATCH #024</span></div>
-              <div class="cv-ticket-poster">
-                <img class="js-ticket-img" src="https://assets-in.bmscdn.com/discovery-catalog/events/et00482388-vwhvgbxfcc-landscape.jpg" alt="Movie verdict ticket preview" loading="lazy">
+            <div class="cv-share-card" aria-label="Sample CritiVue share card preview">
+              <div class="cv-sc-poster">
+                <img class="js-ticket-img" src="https://assets-in.bmscdn.com/discovery-catalog/events/et00482388-vwhvgbxfcc-landscape.jpg" alt="Movie share card preview" loading="lazy">
+                <div class="cv-sc-scrim"></div>
+                <div class="cv-sc-brand"><svg aria-hidden="true"><use href="#cv-logo-mark"/></svg><span>CritiVue</span></div>
+                <span class="cv-sc-dispatch js-ticket-dispatch">2026</span>
               </div>
-              <div class="cv-ticket-score"><span>Consensus</span><strong class="js-ticket-score">3.16<small>/5</small></strong></div>
-              <div class="cv-ticket-perf"></div>
-              <div class="cv-ticket-foot">
-                <div>
-                  <strong class="js-ticket-title">Aakasamlo Oka Tara</strong>
-                  <span>Tap to open film</span>
+              <div class="cv-sc-body">
+                <div class="cv-sc-consensus js-ticket-band">
+                  <span>AI Consensus</span>
+                  <strong class="js-ticket-score">3.16<small>/5</small></strong>
                 </div>
-                <div class="cv-qr" aria-hidden="true"></div>
+                <div class="cv-sc-foot">
+                  <div class="cv-sc-meta">
+                    <strong class="js-ticket-title">Aakasamlo Oka Tara</strong>
+                    <span>Scan to view full reviews</span>
+                  </div>
+                  <svg class="cv-qr-svg" aria-hidden="true"><use href="#ic-qr"/></svg>
+                </div>
               </div>
-            </a>
+            </div>
             <div>
-              <h3>Share a verdict ticket</h3>
+              <h3>Share a verdict card</h3>
               <p>Send a sleek card with poster, score &amp; QR link straight to friends.</p>
             </div>
           </article>
@@ -429,26 +466,43 @@
             </div>
           </article>
 
-          <article class="cv-card cv-span-7 cv-bento-ticket">
-            <a class="cv-ticket js-ticket-link" href="/movie/24/aakasamlo-oka-tara-reviews">
-              <div class="cv-ticket-head"><span>CRITIVUE</span><span class="js-ticket-dispatch">DISPATCH #024</span></div>
-              <div class="cv-ticket-poster">
-                <img class="js-ticket-img" src="https://assets-in.bmscdn.com/discovery-catalog/events/et00482388-vwhvgbxfcc-landscape.jpg" alt="Cinema ticket share card preview" loading="lazy">
-              </div>
-              <div class="cv-ticket-score"><span>Consensus</span><strong class="js-ticket-score">3.16<small>/5</small></strong></div>
-              <div class="cv-ticket-perf"></div>
-              <div class="cv-ticket-foot">
-                <div>
-                  <strong class="js-ticket-title">Aakasamlo Oka Tara</strong>
-                  <span class="js-ticket-slug">critivue.pages.dev/movie/24</span>
+          <article class="cv-card cv-span-7 cv-bento-share">
+            <div class="cv-share-stage" aria-hidden="true">
+              <div class="cv-share-glow"></div>
+              <div class="cv-share-card">
+                <div class="cv-sc-poster">
+                  <img class="js-ticket-img" src="https://assets-in.bmscdn.com/discovery-catalog/events/et00482388-vwhvgbxfcc-landscape.jpg" alt="CritiVue share card preview" loading="lazy">
+                  <div class="cv-sc-scrim"></div>
+                  <div class="cv-sc-brand"><svg><use href="#cv-logo-mark"/></svg><span>CritiVue</span></div>
+                  <span class="cv-sc-dispatch js-ticket-dispatch">2026</span>
                 </div>
-                <div class="cv-qr" aria-hidden="true"></div>
+                <div class="cv-sc-body">
+                  <div class="cv-sc-consensus js-ticket-band">
+                    <div>
+                      <span>AI Consensus Score</span>
+                      <small class="js-ticket-breakdown">Critics 3.2/5 · BMS 9.5/10</small>
+                    </div>
+                    <strong class="js-ticket-score">3.16<small>/5</small></strong>
+                  </div>
+                  <div class="cv-sc-foot">
+                    <div class="cv-sc-meta">
+                      <strong class="js-ticket-title">Aakasamlo Oka Tara</strong>
+                      <span class="js-ticket-slug">critivue.pages.dev/movie/24</span>
+                    </div>
+                    <svg class="cv-qr-svg"><use href="#ic-qr"/></svg>
+                  </div>
+                </div>
               </div>
-            </a>
-            <div class="cv-ticket-copy">
-              <div class="cv-share-label"><svg aria-hidden="true"><use href="#ic-share"/></svg><span>WhatsApp · Stories · Chats</span></div>
-              <h3>Share a verdict card in one tap</h3>
-              <p>Generate clean cinema-ticket cards with the poster, consensus score, source breakdown, and a scannable QR link straight back to the movie.</p>
+            </div>
+            <div class="cv-share-copy">
+              <div class="cv-share-label"><svg aria-hidden="true"><use href="#ic-share"/></svg><span>One-tap share cards</span></div>
+              <h3>Share a verdict card</h3>
+              <p>Generate ready-to-post verdict cards with the poster, consensus score, source breakdown, and a scannable QR link back to the movie.</p>
+              <div class="cv-share-pills">
+                <span>WhatsApp</span>
+                <span>Stories</span>
+                <span>Copy link</span>
+              </div>
             </div>
           </article>
         </div>
