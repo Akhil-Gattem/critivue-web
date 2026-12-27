@@ -21,7 +21,7 @@
 <script type="application/ld+json" id="critivue-jsonld">
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://critivue.pages.dev/#website","name":"CritiVue","url":"https://critivue.pages.dev/","publisher":{"@id":"https://critivue.pages.dev/#organization"}},{"@type":"Organization","@id":"https://critivue.pages.dev/#organization","name":"CritiVue","url":"https://critivue.pages.dev/","description":"CritiVue brings Telugu movie reviews and ratings together. All the Noise. One Clear Verdict. Smart movie review aggregation.","logo":{"@type":"ImageObject","url":"https://critivue.pages.dev/favicon.svg","contentUrl":"https://critivue.pages.dev/favicon.svg","width":384,"height":384}}]}
 </script>
-<title>CritiVue — All the Noise. One Clear Verdict.</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="movie-share.css">
+<title>CritiVue — All the Noise. One Clear Verdict.</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="movie-share.css"><link rel="stylesheet" href="app-banner.css">
 <style>
 html,body{width:100%;height:100%;margin:0;background:#0b0a09;overflow:hidden;font-family:Arial,sans-serif}
 #loading-screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0b0a09;color:#fff3e8;z-index:10}
@@ -33,6 +33,22 @@ html,body{width:100%;height:100%;margin:0;background:#0b0a09;overflow:hidden;fon
 canvas#ComposeTarget{outline:none;width:100%;height:100%}
 </style></head><body>
 <div id="loading-screen" role="status" aria-label="Loading CritiVue"><img src="favicon.svg" alt=""><h1 class="title">CritiVue</h1><p class="subtitle">All the Noise. One Clear Verdict.</p><p class="descriptor">SMART MOVIE REVIEW AGGREGATION</p><noscript><p>Enable JavaScript to open the movie catalog.</p></noscript></div>
+<aside id="app-banner" class="ab-banner" aria-label="CritiVue Android app" hidden>
+  <button id="app-banner-close" class="ab-close" type="button" aria-label="Dismiss banner and continue on web" title="Continue on web">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <span class="ab-icon" aria-hidden="true">
+    <svg viewBox="0 0 256 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#FF5900" d="M33 35 L128 73 L223 35 L128 170 Z M30 38 L89 185 H15 Q0 185 3 169 L20 53 Q22 42 30 38 Z M226 38 L167 185 H241 Q256 185 253 169 L236 53 Q234 42 226 38 Z M12 8 L23 1 Q28 -2 32 4 L42 20 Q27 20 17 34 L7 18 Q4 12 12 8 Z M244 8 L233 1 Q228 -2 224 4 L214 20 Q229 20 239 34 L249 18 Q252 12 244 8 Z"/>
+      <path stroke="#FF5900" stroke-width="4" d="M18 39 Q25 23 39 27 M217 27 Q231 23 238 39"/>
+    </svg>
+  </span>
+  <div class="ab-meta">
+    <p class="ab-title">CritiVue App</p>
+    <p class="ab-subtitle">Play Store · Free</p>
+  </div>
+  <a id="app-banner-get" class="ab-get-btn" href="https://play.google.com/store/apps/details?id=com.zimneos.critivue" target="_blank" rel="noopener noreferrer">Get</a>
+</aside>
 <canvas id="ComposeTarget" aria-label="CritiVue movie catalog">Explore movie reviews, ratings, and trailers on CritiVue.</canvas>
 <dialog id="movie-share" aria-labelledby="movie-share-title" tabindex="-1">
   <div class="ms-card">
@@ -88,5 +104,5 @@ canvas#ComposeTarget{outline:none;width:100%;height:100%}
     </div>
   </div>
 </dialog>
-<script src="movie-share.js"></script><script src="composeApp.js"></script>
+<script src="movie-share.js"></script><script src="app-banner.js"></script><script src="composeApp.js"></script>
 </body></html>
